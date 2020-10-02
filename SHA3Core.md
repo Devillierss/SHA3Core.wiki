@@ -1,5 +1,3 @@
-# SHA3Core
-
 SHA3Core is a native C# dotnet core Implementation of Keccak, SHA3 and Shake
 
 ## Overview
