@@ -11,10 +11,11 @@ Each class contains a Hash method that can either accept a string or a byte[].
 
 Create Instance of Algorithm Class
 
-`var sha3 = new SHA3(SHA3BitType.S512);`
+```csharp
+var sha3 = new SHA3(SHA3BitType.S512);`
 
 Call Hash method
 
-`var result = sha3.Hash(InputMessage);`
+var result = sha3.Hash(InputMessage);`
 
 
